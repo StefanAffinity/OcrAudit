@@ -1,0 +1,6 @@
+build
+dist
+logs
+target
+venv
+output.csv

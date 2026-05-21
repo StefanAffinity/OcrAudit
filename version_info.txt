@@ -1,0 +1,30 @@
+VSVersionInfo(
+  ffi=FixedFileInfo(
+    filevers=(1, 0, 0, 0),       # Must be a 4-tuple
+    prodvers=(1, 0, 0, 0),
+    mask=0x3f,
+    flags=0x0,
+    OS=0x40004,
+    fileType=0x1,
+    subtype=0x0,
+    date=(0, 0)
+  ),
+  kids=[
+    StringFileInfo([
+      StringTable(
+        '040904B0',              # 0409 = English, 04B0 = Unicode
+        [
+          StringStruct('CompanyName',      'Affinity Consulting Group'),
+          StringStruct('FileDescription',  'OCR Scanner Utility'),
+          StringStruct('FileVersion',      '1.0.0.0'),
+          StringStruct('InternalName',     'ACG-OcrAudit'),
+          StringStruct('LegalCopyright',   '© 2026 Affinity Consulting Group'),
+          StringStruct('OriginalFilename', 'OcrAudit.exe'),
+          StringStruct('ProductName',      'ACG-OcrAudit'),
+          StringStruct('ProductVersion',   '1.0.0.0'),
+        ]
+      )
+    ]),
+    VarFileInfo([VarStruct('Translation', [0x0409, 0x04B0])])
+  ]
+)
